@@ -806,4 +806,9 @@ HAペア：18（ノード^1^</block>
   <block id="f028fcd0284047124594722c75555ce3" category="section-title">9.14.1 GA（2024年3月5日）</block>
   <block id="0674c14b73a943e34d8e05afbc0eb71f" category="section-title">9.14.1 RC1 (2023年12月6日)</block>
   <block id="fb83bdf454bf964031306f46d967b051" category="paragraph">以下の表に示す帯域幅は、各インスタンスタイプに記載されている AWS の制限と一致しています。これらの制限は、Cloud Volumes ONTAP が提供できるものと完全には一致しません。期待されるパフォーマンスについては、<block ref="f9e25e1e3616de01564541c204317f8f" category="inline-link-rx"></block>を参照してください。</block>
+  <block id="729d43cc6f405fe428c5d6d4f1d4c972" category="section-title">9.14.1 P18HF1（2 November 2026）</block>
+  <block id="be2d95064c219a51c8b3208a552fa94c" category="paragraph">すべてのクラウドプロバイダーのCloud Volumes ONTAPで、9.14.1 P18HF1パッチが利用可能になりました。このパッチは、9.14.1向けのONTAPホットフィックスと互換性があります。</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Cloud Volumes ONTAPシステムの場合、Consoleでこのホットフィックスへのアップグレードを求められることがあります。ただし、このホットフィックスがサポートされるのは、Consoleエージェントのバージョンが4.12.0以降の場合のみです。Consoleエージェントのバージョンが4.12.0より前の場合は、プロンプトを無視してください。</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console エージェント 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
