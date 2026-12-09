@@ -811,4 +811,6 @@ HAペア：18（ノード^1^</block>
   <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Cloud Volumes ONTAPシステムの場合、Consoleでこのホットフィックスへのアップグレードを求められることがあります。ただし、このホットフィックスがサポートされるのは、Consoleエージェントのバージョンが4.12.0以降の場合のみです。Consoleエージェントのバージョンが4.12.0より前の場合は、プロンプトを無視してください。</block>
   <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console エージェント 4.12.0</block>
   <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
+  <block id="6401f689d427fa82e378a07ad47a6593" category="section-title">9.14.1 P18HF2（7 December 2026）</block>
+  <block id="05ac41b1c51982b58a479e8b23b94ccd" category="paragraph">すべてのクラウドプロバイダーのCloud Volumes ONTAPで、9.14.1 P18HF2パッチが利用可能になりました。このパッチは、9.14.1向けのONTAPホットフィックスと互換性があります。</block>
 </blocks>
